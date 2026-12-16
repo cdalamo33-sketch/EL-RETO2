@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #2c3e50;
+}
+
+.dashboard {
+  display: flex;
+  flex-wrap: wrap;
+  width: 1000px;
+  height: 600px;
+  background: #ecf0f1;
+  padding: 20px;
+  gap: 15px;
+  
+  /* PROPIEDADES AÑADIDAS PARA EL RETO */
+  justify-content: center;       /* Centra las tarjetas horizontalmente en cada fila */
+  align-content: space-around;   /* Distribuye las 3 filas uniformemente en el eje vertical */
+}
+
+.tarjeta {
+  width: 200px;
+  height: 100px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Colores para las 12 tarjetas */
+.t1  { background: #3498db; }
+.t2  { background: #2ecc71; }
+.t3  { background: #e74c3c; }
+.t4  { background: #f39c12; }
+.t5  { background: #9b59b6; }
+.t6  { background: #1abc9c; }
+.t7  { background: #d35400; }
+.t8  { background: #34495e; }
+.t9  { background: #e67e22; }
+.t10 { background: #16a085; }
+.t11 { background: #8e44ad; }
+.t12 { background: #27ae60; }
